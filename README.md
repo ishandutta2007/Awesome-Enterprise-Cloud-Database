@@ -73,3 +73,20 @@ The global **Cloud Database and DBaaS market** is valued at approximately **$24B
 | **[Apache Cassandra](https://github.com/apache/cassandra)** | [![GitHub stars](https://img.shields.io/github/stars/apache/cassandra?style=social&color=white)](https://github.com/apache/cassandra/stargazers) | Wide-Column (NoSQL) | DataStax Astra DB | Masterless ring architecture, linear scalability, tunable consistency | Apache 2.0 |
 | **[MariaDB](https://github.com/MariaDB/server)** | [![GitHub stars](https://img.shields.io/github/stars/MariaDB/server?style=social&color=white)](https://github.com/MariaDB/server/stargazers) | Relational (RDBMS) | MariaDB SkySQL | Drop-in MySQL replacement, Galera Cluster, ColumnStore | GPLv2 |
 | **[CrateDB](https://github.com/crate/crate)** | [![GitHub stars](https://img.shields.io/github/stars/crate/crate?style=social&color=white)](https://github.com/crate/crate/stargazers) | Distributed SQL (Time-Series/JSON) | CrateDB Cloud | Hybrid SQL + NoSQL, real-time full-text search & time-series analytics | Apache 2.0 |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Cloud-Database&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Cloud-Database&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise Cloud Databases**! 🙏 If you found this repository helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing your favorite cloud databases
+- 📢 **Sharing** it with your network
+
+You can also support my work by buying me a coffee via my **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)** ☕.
